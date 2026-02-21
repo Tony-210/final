@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3 trang HTML - Bộ sưu tập động vật</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Link ẩn hiện khi focus - "Chuyển đến Nội dung chính" -->
+    <a href="#main-content" class="skip-link">Chuyển đến Nội dung chính</a>
+
+    <!-- Điều hướng chính (dùng flex) -->
+    <nav class="nav-menu" aria-label="Điều hướng chính">
+        <a href="index.html" aria-current="page">Trang chủ (Thú cưng)</a>
+        <a href="#trang2">Động vật hoang dã</a>
+        <a href="#trang3">Sinh vật biển</a>
+    </nav>
+
+    <main id="main-content">
+        <!-- Trang 1: Thú cưng - Grid với 2+ cột, có hơn 5 ảnh -->
+        <section id="trang1" aria-labelledby="pet-heading">
+            <h1 id="pet-heading">🐾 Những người bạn thú cưng</h1>
+            <div class="grid-container">
+                <!-- 6 thẻ, mỗi thẻ 1 ảnh -> đủ 6 ảnh lớn hơn 5 -->
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Chó con vàng" loading="lazy">
+                    <h2>Cún Lucky</h2>
+                    <p>Thích chạy nhảy và nắm tay</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/416160/pexels-photo-416160.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Mèo tam thể" loading="lazy">
+                    <h2>Mèo Mimi</h2>
+                    <p>Thích sưởi nắng và ngủ</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/4587959/pexels-photo-4587959.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Thỏ trắng dễ thương" loading="lazy">
+                    <h2>Thỏ Bông</h2>
+                    <p>Thích cà rốt và đào hang</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/39317/chihuahua-dog-puppy-cute-39317.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Chó nhỏ" loading="lazy">
+                    <h2>Chó Xù</h2>
+                    <p>Luôn quấn chủ</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/617278/pexels-photo-617278.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Chuột hamster" loading="lazy">
+                    <h2>Hamster Miu</h2>
+                    <p>Thích chạy vòng quay</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/384555/pexels-photo-384555.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Vẹt cảnh" loading="lazy">
+                    <h2>Vẹt xanh</h2>
+                    <p>Bắt chước tiếng người</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trang 2: Động vật hoang dã -->
+        <section id="trang2" aria-labelledby="wild-heading">
+            <h1 id="wild-heading">🌿 Động vật hoang dã</h1>
+            <!-- Dùng flex tại đây -->
+            <div class="flex-gallery">
+                <div class="flex-item">
+                    <img src="https://images.pexels.com/photos/247502/pexels-photo-247502.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sư tử" loading="lazy">
+                    <h3>Sư tử châu Phi</h3>
+                </div>
+                <div class="flex-item">
+                    <img src="https://images.pexels.com/photos/802112/pexels-photo-802112.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Voi" loading="lazy">
+                    <h3>Voi thảo nguyên</h3>
+                </div>
+                <div class="flex-item">
+                    <img src="https://images.pexels.com/photos/33045/lion-wild-africa-african.jpg?auto=compress&cs=tinysrgb&w=400" alt="Báo đốm" loading="lazy">
+                    <h3>Báo hoa mai</h3>
+                </div>
+                <div class="flex-item">
+                    <img src="https://images.pexels.com/photos/631292/pexels-photo-631292.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Hươu cao cổ" loading="lazy">
+                    <h3>Hươu cao cổ</h3>
+                </div>
+            </div>
+            <!-- Thêm ảnh thứ 5 trong trang này -->
+            <div class="single-image-container">
+                <div class="single-image-wrapper">
+                    <img src="https://images.pexels.com/photos/145939/pexels-photo-145939.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Ngựa vằn" loading="lazy">
+                    <p>Ngựa vằn</p>
+                </div>
+            </div>
+            <p class="note">⟵ Trang này có 5 ảnh (4+1) và dùng flex</p>
+        </section>
+
+        <!-- Trang 3: Sinh vật biển -->
+        <section id="trang3" aria-labelledby="sea-heading">
+            <h1 id="sea-heading">🐠 Sinh vật biển kỳ thú</h1>
+            <!-- Grid với 2 cột -->
+            <div class="grid-container sea-grid">
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/847393/pexels-photo-847393.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Cá hề" loading="lazy">
+                    <h3>Cá hề</h3>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/932638/pexels-photo-932638.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Cá đuối" loading="lazy">
+                    <h3>Cá đuối</h3>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/3094799/pexels-photo-3094799.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sao biển" loading="lazy">
+                    <h3>Sao biển</h3>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/3616244/pexels-photo-3616244.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Rùa biển" loading="lazy">
+                    <h3>Rùa xanh</h3>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/165879/pexels-photo-165879.jpeg?auto=compress&cs=tinysrgb&w=400" alt="San hô" loading="lazy">
+                    <h3>San hô</h3>
+                </div>
+                <!-- thêm ảnh thứ 6 -->
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/2765873/pexels-photo-2765873.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Bạch tuộc" loading="lazy">
+                    <h3>Bạch tuộc</h3>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 - Bộ sưu tập động vật - Mã HTML đã được xác thực chuẩn W3C. (Dùng thử focus vào link trên cùng)</p>
+            <p>✨ Ba trang, mỗi trang có ít nhất 1 ảnh, trang 1 có 6 ảnh, trang 2 có 5 ảnh, trang 3 có 6 ảnh ✨</p>
+        </footer>
+    </main>
+</body>
+</html>

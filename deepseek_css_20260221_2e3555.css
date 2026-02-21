@@ -1,0 +1,229 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #1e2b2f;
+    line-height: 1.6;
+    padding: 1.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ===== SKIP LINK CHỈ HIỆN KHI FOCUS ===== */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #1e3c4f;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 0 0 0.5rem 0.5rem;
+    font-weight: bold;
+    transition: top 0.2s ease;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    position: absolute;
+    top: 0;
+    outline: 3px solid #f9c74f;
+}
+
+/* ===== ĐIỀU HƯỚNG (FLEX + NHIỀU THUỘC TÍNH) ===== */
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    background: #2b5f6c;
+    padding: 1rem 2rem;
+    border-radius: 3rem 3rem 1rem 1rem;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    margin-bottom: 2rem;
+    border: 1px solid #f9c74f;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1.2rem;
+    border-radius: 2rem;
+    background-color: rgba(255,255,255,0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid transparent;
+}
+
+/* Hiệu ứng hover thú vị: phóng to và đổi màu */
+.nav-menu a:hover {
+    background-color: #f9c74f;
+    color: #1e2b2f;
+    transform: scale(1.15) translateY(-3px);
+    box-shadow: 0 10px 15px -5px rgba(0,0,0,0.5);
+    border-color: #ffffff;
+}
+
+/* ===== TIÊU ĐỀ ===== */
+h1 {
+    text-align: center;
+    margin: 1rem 0 2rem;
+    color: #1e3c4f;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 0 #f9c74f;
+}
+
+section {
+    scroll-margin-top: 2rem;
+    margin-bottom: 4rem;
+}
+
+/* ===== QUY TẮC CHUNG CHO HÌNH ẢNH (MÔ HÌNH HỘP) ===== */
+img {
+    border: 4px solid #ffffff;
+    padding: 6px;
+    border-radius: 25px 10px 25px 10px;
+    background-color: #e9c46a;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease, filter 0.4s ease, border-radius 0.3s;
+    display: block;
+    object-fit: cover;
+}
+
+/* Hover thú vị cho ảnh */
+img:hover {
+    transform: scale(1.02) rotate(0.5deg);
+    filter: brightness(1.08) contrast(1.1);
+    border-radius: 40px 10px 40px 10px;
+    border-color: #f9c74f;
+    cursor: pointer;
+}
+
+/* ===== GRID LAYOUT (dùng cho ít nhất 2 cột) ===== */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2.5rem 0;
+    background: #e0f2e9;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.sea-grid {
+    background: #a2d9e6;
+}
+
+/* ===== FLEX LAYOUT ===== */
+.flex-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.8rem;
+    background: #cfe1e6;
+    padding: 2rem;
+    border-radius: 2rem;
+    margin: 2rem 0;
+}
+
+.flex-item {
+    flex: 1 1 240px;
+    max-width: 300px;
+    background: #f8f3e6;
+    padding: 1rem;
+    border-radius: 2rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.flex-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== NTH-CHILD VÍ DỤ ===== */
+/* Mỗi ảnh thứ 2 trong grid sẽ có kiểu viền khác */
+.grid-container .card:nth-child(even) img {
+    border-radius: 50px 5px 50px 5px;
+    border-style: dashed;
+    border-color: #2b5f6c;
+}
+
+/* Ảnh thứ lẻ trong flex-item */
+.flex-gallery .flex-item:nth-child(odd) img {
+    border-radius: 15px 50px 15px 50px;
+    border-width: 6px;
+    border-color: #e76f51;
+}
+
+/* ===== THẺ CARD ===== */
+.card {
+    background: #fefae0;
+    border-radius: 30px;
+    padding: 1.2rem;
+    box-shadow: 0 5px 0 #bc6c25;
+    text-align: center;
+}
+
+.card h2, .card h3 {
+    margin: 0.5rem 0;
+    color: #283618;
+}
+
+/* ===== SINGLE IMAGE CONTAINER (cho ảnh thứ 5 trang 2) ===== */
+.single-image-container {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.single-image-wrapper {
+    flex: 0 1 300px;
+    text-align: center;
+}
+
+.note {
+    text-align: center;
+    font-style: italic;
+    color: #2b5f6c;
+}
+
+/* ===== CHÂN TRANG ===== */
+footer {
+    text-align: center;
+    margin-top: 3rem;
+    font-style: italic;
+    border-top: 2px solid #bc6c25;
+    padding-top: 1rem;
+}
+
+/* ===== FOCUS STYLES ===== */
+a:focus {
+    outline: 3px solid #f9c74f;
+    outline-offset: 4px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .nav-menu {
+        gap: 1rem;
+        padding: 0.8rem;
+    }
+    
+    .nav-menu a {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+}
